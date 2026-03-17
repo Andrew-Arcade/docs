@@ -28,8 +28,8 @@ It is very simple to prepare your game as a cabinet for Andrew Arcade. You just 
 1. Build your game for linux.
 2. Place the build into a folder in your repo.
 3. Create your cabinet's metadata.
-  1. Make a new file "cabinet.json" in the root of your repo.
-  2. Copy the template from below and modify it to match your game.
+    1. Make a new file "cabinet.json" in the root of your repo.
+    2. Copy the template from below and modify it to match your game.
 4. Add your repo to the ["cabinets.json"](https://github.com/Andrew-Arcade/driver/blob/main/cabinets.json) file in the driver's root folder.
 5. Make a PR so maintainers can review your cabinet and make sure everything is setup correctly. If everything is good, we will accept your cabinet into Andrew Arcade!
 
