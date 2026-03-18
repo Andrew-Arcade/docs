@@ -14,6 +14,8 @@ Follow the steps carefully.
 4. Connect periferals to the Raspberry Pi 5.
 5. Boot up the Raspberry Pi 5.
 6. Follow DietPi's instructions to setup your device.
+    1. Make sure to setup an internet connection as it will be needed.
+    2. You will only need to setup the root account, the setup script will handle creating the "arcade" user.
 7. Login as root.
 8. Execute the Andrew Arcade setup script by running:
 ```bash
